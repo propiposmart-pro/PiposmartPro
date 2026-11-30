@@ -1,14 +1,14 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/providers/register_provider.dart';
-import 'package:ayocucinew/screens/auth/steps/step_outlet.dart';
-import 'package:ayocucinew/screens/auth/steps/step_password.dart';
-import 'package:ayocucinew/screens/auth/steps/step_phone.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/providers/register_provider.dart';
+import 'package:piposmart_pro/screens/auth/steps/step_outlet.dart';
+import 'package:piposmart_pro/screens/auth/steps/step_password.dart';
+import 'package:piposmart_pro/screens/auth/steps/step_phone.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 import 'steps/step_account.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class RegisterMasterScreen extends StatefulWidget {
   final Map<String, dynamic>? googleData;

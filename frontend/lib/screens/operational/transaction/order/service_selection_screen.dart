@@ -1,8 +1,8 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/shared/widgets/currency_formatter.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/currency_formatter.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
-import 'package:ayocucinew/shared/widgets/app_search_field.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_search_field.dart';
 import 'package:provider/provider.dart';
 import '../../../../providers/service_provider.dart';
 import '../../../../providers/transaction_provider.dart';
@@ -10,8 +10,8 @@ import '../../../../shared/widgets/custom_toast.dart';
 import '../../../../shared/widgets/empty_state_widget.dart';
 import '../widgets/modal_input_qty.dart';
 import '../../../../data/models/service_model.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/shared/widgets/responsive_center.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/responsive_center.dart';
 
 class ServiceSelectionScreen extends StatefulWidget {
   const ServiceSelectionScreen({super.key});

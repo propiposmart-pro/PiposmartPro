@@ -1,12 +1,12 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/notaprint_provider.dart';
-import 'package:ayocucinew/providers/permission_provider.dart';
-import 'package:ayocucinew/providers/transaction_provider.dart';
-import 'package:ayocucinew/screens/settings/printer/kelolah_permission.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/shared/widgets/send_nota_bottom_sheet.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/notaprint_provider.dart';
+import 'package:piposmart_pro/providers/permission_provider.dart';
+import 'package:piposmart_pro/providers/transaction_provider.dart';
+import 'package:piposmart_pro/screens/settings/printer/kelolah_permission.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/shared/widgets/send_nota_bottom_sheet.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:provider/provider.dart';
 

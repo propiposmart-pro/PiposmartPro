@@ -1,12 +1,12 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/providers/referral_provider.dart';
-import 'package:ayocucinew/screens/settings/referral/hadiah/my_reward_page.dart';
-import 'package:ayocucinew/screens/settings/referral/owner_rekrutmen/recruited_owners_page.dart';
-import 'package:ayocucinew/screens/settings/referral/top_rank_owner_page.dart';
-import 'package:ayocucinew/screens/settings/referral/owner_rekrutmen/terms_and_conditions_page.dart';
-import 'package:ayocucinew/screens/settings/referral/skleton_reffreal_page.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/providers/referral_provider.dart';
+import 'package:piposmart_pro/screens/settings/referral/hadiah/my_reward_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/owner_rekrutmen/recruited_owners_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/top_rank_owner_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/owner_rekrutmen/terms_and_conditions_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/skleton_reffreal_page.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -16,7 +16,7 @@ import 'widgets/referral_invitation_history_card.dart';
 import 'widgets/referral_invite_card.dart';
 import 'widgets/referral_menu_tile.dart';
 import 'widgets/referral_promo_tiles.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class ReferralPage extends StatefulWidget {
   const ReferralPage({super.key});

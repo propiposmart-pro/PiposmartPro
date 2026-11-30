@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/utils/auth_storage.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/utils/auth_storage.dart';
 import 'package:flutter/foundation.dart';
 
 class InventoryProvider extends ChangeNotifier {

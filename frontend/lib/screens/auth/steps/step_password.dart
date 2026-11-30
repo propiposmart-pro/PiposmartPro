@@ -1,10 +1,10 @@
 // ignore_for_file: use_build_context_synchronously
 
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/auth/legal/kebijakan_privasi.dart';
-import 'package:ayocucinew/screens/auth/legal/syarat_dan_ketentuan.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/auth/legal/kebijakan_privasi.dart';
+import 'package:piposmart_pro/screens/auth/legal/syarat_dan_ketentuan.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -12,7 +12,7 @@ import '../../../providers/auth_provider.dart';
 import '../../../providers/register_provider.dart';
 import '../../../shared/widgets/custom_textfield.dart';
 import '../../../shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 import '../widgets/registration_success_screen.dart';
 
 class StepPassword extends StatefulWidget {

@@ -2,7 +2,7 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:confetti/confetti.dart';
 import 'package:flutter/material.dart';
 
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class CelebrationChipData {
   const CelebrationChipData({required this.icon, required this.text});

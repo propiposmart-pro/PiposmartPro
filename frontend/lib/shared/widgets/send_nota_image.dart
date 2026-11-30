@@ -1,8 +1,8 @@
 import 'dart:io';
-import 'package:ayocucinew/data/models/customer_model.dart';
-import 'package:ayocucinew/data/models/setting_nota_model.dart';
-import 'package:ayocucinew/shared/widgets/nota_text_builder.dart';
-import 'package:ayocucinew/shared/widgets/nota_preview_widget.dart';
+import 'package:piposmart_pro/data/models/customer_model.dart';
+import 'package:piposmart_pro/data/models/setting_nota_model.dart';
+import 'package:piposmart_pro/shared/widgets/nota_text_builder.dart';
+import 'package:piposmart_pro/shared/widgets/nota_preview_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';

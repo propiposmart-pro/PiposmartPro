@@ -1,9 +1,9 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/providers/work_log_provider.dart';
-import 'package:ayocucinew/screens/operational/employee/work_log/widgets/work_log_employee_card.dart';
-import 'package:ayocucinew/screens/operational/employee/work_log/widgets/work_log_info_state.dart';
-import 'package:ayocucinew/screens/operational/employee/work_log/widgets/work_log_shimmer.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/work_log_provider.dart';
+import 'package:piposmart_pro/screens/operational/employee/work_log/widgets/work_log_employee_card.dart';
+import 'package:piposmart_pro/screens/operational/employee/work_log/widgets/work_log_info_state.dart';
+import 'package:piposmart_pro/screens/operational/employee/work_log/widgets/work_log_shimmer.dart';
 import 'package:flutter/material.dart';
 
 class WorkLogEmployeePicker extends StatelessWidget {

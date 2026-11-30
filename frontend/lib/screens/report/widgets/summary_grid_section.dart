@@ -1,11 +1,11 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import '../../../data/models/report_model.dart';
 import '../../../providers/auth_provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/core/utils/trend_label.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/utils/trend_label.dart';
 
 class SummaryGridSection extends StatelessWidget {
   final SummaryReport? summary;

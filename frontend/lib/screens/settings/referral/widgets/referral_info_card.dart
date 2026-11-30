@@ -1,7 +1,7 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 /// Groups the referral code field with the two info accordions
 /// ("Cara Dapat Bonus Referral" and "Ketentuan Reward") into a single

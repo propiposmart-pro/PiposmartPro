@@ -1,13 +1,13 @@
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/screens/inventory/models/inventory_category.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_category_editor_sheet.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_category_settings_card.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_settings_header.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_settings_section_header.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_settings_tip_card.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_stock_reminder_card.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/providers/inventory_provider.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/screens/inventory/models/inventory_category.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_category_editor_sheet.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_category_settings_card.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_settings_header.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_settings_section_header.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_settings_tip_card.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_stock_reminder_card.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/providers/inventory_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

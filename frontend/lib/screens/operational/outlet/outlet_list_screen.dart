@@ -1,10 +1,10 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // lib/screens/operational/outlet/outlet_list_screen.dart
 
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../../../core/utils/api_client.dart';
@@ -13,7 +13,7 @@ import '../../../providers/auth_provider.dart';
 import '../../../shared/widgets/custom_toast.dart';
 import '../../../data/models/outlet_model.dart'; // Import model
 import 'add_outlet_screen.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class OutletListScreen extends StatefulWidget {
   const OutletListScreen({super.key});

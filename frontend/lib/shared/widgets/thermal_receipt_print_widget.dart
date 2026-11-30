@@ -1,9 +1,9 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/data/models/customer_model.dart';
-import 'package:ayocucinew/data/models/setting_nota_model.dart';
-import 'package:ayocucinew/shared/widgets/app_cached_network_image.dart';
-import 'package:ayocucinew/shared/widgets/currency_formatter.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/data/models/customer_model.dart';
+import 'package:piposmart_pro/data/models/setting_nota_model.dart';
+import 'package:piposmart_pro/shared/widgets/app_cached_network_image.dart';
+import 'package:piposmart_pro/shared/widgets/currency_formatter.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:qr_flutter/qr_flutter.dart';

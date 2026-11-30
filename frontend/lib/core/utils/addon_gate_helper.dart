@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
 
 bool shouldEnforceAddonLock(BuildContext context) {
   final outlet = context.read<AppProvider>().outlet;

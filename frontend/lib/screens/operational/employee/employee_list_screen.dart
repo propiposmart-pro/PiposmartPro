@@ -1,12 +1,12 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // ignore_for_file: use_build_context_synchronously
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/operational/employee/employee_detail_screen.dart';
-import 'package:ayocucinew/screens/operational/employee/widgets/employee_form_screen.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/aktivasi_akun_screen.dart';
-import 'package:ayocucinew/shared/widgets/empty_state_widget.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/operational/employee/employee_detail_screen.dart';
+import 'package:piposmart_pro/screens/operational/employee/widgets/employee_form_screen.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/aktivasi_akun_screen.dart';
+import 'package:piposmart_pro/shared/widgets/empty_state_widget.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -15,7 +15,7 @@ import '../../../providers/app_provider.dart';
 import '../../../providers/auth_provider.dart';
 import '../../../data/models/pegawai_model.dart';
 import '../../../shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class EmployeeListScreen extends StatefulWidget {
   final bool openSalarySettings;

@@ -1,4 +1,4 @@
-import 'package:ayocucinew/screens/auth/legal/legal_document_page.dart';
+import 'package:piposmart_pro/screens/auth/legal/legal_document_page.dart';
 import 'package:flutter/material.dart';
 
 class SyaratKetentuanPage extends StatelessWidget {

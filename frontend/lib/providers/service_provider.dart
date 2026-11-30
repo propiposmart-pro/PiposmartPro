@@ -1,8 +1,8 @@
 // lib/providers/service_provider.dart
 
 import 'dart:convert';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/utils/auth_storage.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/utils/auth_storage.dart';
 import 'package:flutter/material.dart';
 import '../data/models/service_model.dart';
 

@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/utils/auth_storage.dart';
-import 'package:ayocucinew/data/models/pegawai_model.dart';
-import 'package:ayocucinew/providers/pegawai_provider.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_configuration.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/utils/auth_storage.dart';
+import 'package:piposmart_pro/data/models/pegawai_model.dart';
+import 'package:piposmart_pro/providers/pegawai_provider.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_configuration.dart';
 import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:intl/intl.dart';

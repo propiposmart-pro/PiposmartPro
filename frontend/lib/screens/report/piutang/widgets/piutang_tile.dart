@@ -1,9 +1,9 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/data/models/finance_model.dart';
-import 'package:ayocucinew/screens/status/detail/detail_orderan_sereen.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/data/models/finance_model.dart';
+import 'package:piposmart_pro/screens/status/detail/detail_orderan_sereen.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class PiutangTile extends StatelessWidget {
   final PiutangReport item;

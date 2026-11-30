@@ -1,14 +1,14 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/screens/settings/outlet/metode_pembayaran/list_metode_pembayaran.dart';
-import 'package:ayocucinew/screens/settings/outlet/edit_profile_outlet_screen.dart'; // Import Screen Baru
-import 'package:ayocucinew/screens/settings/outlet/widgets/modal_pengaturan_outlet.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/screens/settings/outlet/metode_pembayaran/list_metode_pembayaran.dart';
+import 'package:piposmart_pro/screens/settings/outlet/edit_profile_outlet_screen.dart'; // Import Screen Baru
+import 'package:piposmart_pro/screens/settings/outlet/widgets/modal_pengaturan_outlet.dart';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class KonfigurasiProfilOutletPage extends StatefulWidget {
   const KonfigurasiProfilOutletPage({super.key});

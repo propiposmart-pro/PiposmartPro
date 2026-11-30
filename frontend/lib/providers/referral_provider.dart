@@ -1,8 +1,8 @@
 import 'dart:convert';
-import 'package:ayocucinew/core/constants/api_endpoints.dart';
-import 'package:ayocucinew/core/events/app_events.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/data/models/referral_model.dart';
+import 'package:piposmart_pro/core/constants/api_endpoints.dart';
+import 'package:piposmart_pro/core/events/app_events.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/data/models/referral_model.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 

@@ -2,20 +2,20 @@
 
 import 'dart:async';
 
-import 'package:ayocucinew/core/update/app_update_service.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/utils/app_image_cache.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/providers/content_provider.dart';
-import 'package:ayocucinew/screens/auth/onboarding_screen.dart';
-import 'package:ayocucinew/shared/widgets/app_update_prompt_card.dart';
-import 'package:ayocucinew/shared/widgets/update_required_view.dart';
+import 'package:piposmart_pro/core/update/app_update_service.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/utils/app_image_cache.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/providers/content_provider.dart';
+import 'package:piposmart_pro/screens/auth/onboarding_screen.dart';
+import 'package:piposmart_pro/shared/widgets/app_update_prompt_card.dart';
+import 'package:piposmart_pro/shared/widgets/update_required_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/foundation.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class SplashScreen extends StatefulWidget {

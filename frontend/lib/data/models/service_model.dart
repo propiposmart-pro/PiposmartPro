@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/utils/layanan_icon_resolver.dart';
+import 'package:piposmart_pro/core/utils/layanan_icon_resolver.dart';
 
 class ServiceCategory {
   String id;

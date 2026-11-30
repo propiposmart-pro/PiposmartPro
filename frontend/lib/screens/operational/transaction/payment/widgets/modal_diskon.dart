@@ -1,13 +1,13 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/settings/diskon/diskon_form_screen.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/settings/diskon/diskon_form_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/providers/transaction_provider.dart';
-import 'package:ayocucinew/providers/diskon_provider.dart';
-import 'package:ayocucinew/data/models/diskon_model.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/transaction_provider.dart';
+import 'package:piposmart_pro/providers/diskon_provider.dart';
+import 'package:piposmart_pro/data/models/diskon_model.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class DiscountModal extends StatefulWidget {
   final ScrollController? scrollController;

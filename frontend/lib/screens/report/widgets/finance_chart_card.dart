@@ -1,15 +1,15 @@
 import 'dart:math' as math;
 
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/empty_state_widget.dart';
+import 'package:piposmart_pro/shared/widgets/empty_state_widget.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
 import '../../../data/models/finance_model.dart';
 import '../../../data/models/report_model.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/core/utils/trend_label.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/utils/trend_label.dart';
 
 class FinanceChartCard extends StatelessWidget {
   final List<ChartDataFinance> data;

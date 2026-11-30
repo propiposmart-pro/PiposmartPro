@@ -1,11 +1,11 @@
 // lib/screens/operational/customer/widgets/customer_preview_sheet.dart
 
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/utils/quantity_formatter.dart';
+import 'package:piposmart_pro/core/utils/quantity_formatter.dart';
 import '../../../../data/models/customer_model.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/providers/customer_deposit_provider.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/customer_deposit_provider.dart';
 import 'package:provider/provider.dart';
 import '../customer_deposit_screen.dart';
 

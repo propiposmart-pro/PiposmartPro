@@ -1,9 +1,9 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // lib/screens/settings/keuangan/kategori_pengeluaran/kategori_list.dart
 
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../../../../providers/kategori_pengeluaran_provider.dart';
@@ -11,7 +11,7 @@ import '../../../../data/models/kategori_pengeluaran_model.dart';
 import '../../../../shared/widgets/empty_state_widget.dart';
 import '../../../../shared/widgets/custom_toast.dart';
 import 'widgets/modal_add_kategori_pengeluaran.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class KategoriPengeluaranListScreen extends StatefulWidget {
   const KategoriPengeluaranListScreen({super.key});

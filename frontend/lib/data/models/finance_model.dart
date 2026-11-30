@@ -1,4 +1,4 @@
-import 'package:ayocucinew/core/utils/unit_label.dart';
+import 'package:piposmart_pro/core/utils/unit_label.dart';
 import 'customer_model.dart';
 
 class FinanceSummary {

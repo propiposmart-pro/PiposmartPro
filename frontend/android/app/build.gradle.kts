@@ -63,12 +63,12 @@ android {
         create("prod") {
             dimension = "environment"
             resValue("string", "app_name", "Piposmart Pro")
-            manifestPlaceholders["appLabel"] = "Ayo Cuci"
+            manifestPlaceholders["appLabel"] = "Piposmart Pro"
         }
     }
 
     signingConfigs {
-        create("ayocuciDebug") {
+        create("piposmartDebug") {
             if (hasDebugKeystore) {
                 keyAlias = debugKeystoreProperties.getProperty("keyAlias")
                 keyPassword = debugKeystoreProperties.getProperty("keyPassword")
@@ -90,7 +90,7 @@ android {
     buildTypes {
         debug {
             if (hasDebugKeystore) {
-                signingConfig = signingConfigs.getByName("ayocuciDebug")
+                signingConfig = signingConfigs.getByName("piposmartDebug")
             }
         }
 

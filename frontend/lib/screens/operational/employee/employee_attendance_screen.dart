@@ -6,13 +6,13 @@ import 'package:intl/intl.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:provider/provider.dart';
 
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/attendance_provider.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/attendance_provider.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 
 part 'employee_attendance/widgets/attendance_cards.dart';
 part 'employee_attendance/widgets/attendance_history.dart';

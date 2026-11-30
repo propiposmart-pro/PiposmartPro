@@ -1,11 +1,11 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/utils/auth_storage.dart';
-import 'package:ayocucinew/core/utils/image_picker_helper.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/utils/auth_storage.dart';
+import 'package:piposmart_pro/core/utils/image_picker_helper.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:intl/intl.dart';

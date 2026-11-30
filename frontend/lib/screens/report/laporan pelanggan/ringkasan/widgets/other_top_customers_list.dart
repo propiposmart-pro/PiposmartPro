@@ -1,6 +1,6 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:ayocucinew/screens/report/laporan%20pelanggan/ringkasan/widgets/top_customer_podium.dart';
+import 'package:piposmart_pro/screens/report/laporan%20pelanggan/ringkasan/widgets/top_customer_podium.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 

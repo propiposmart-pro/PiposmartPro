@@ -1,12 +1,12 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/item_provider.dart';
-import 'package:ayocucinew/providers/transaction_provider.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/item_provider.dart';
+import 'package:piposmart_pro/providers/transaction_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../constants/app_colors.dart';
 import 'section_card_widget.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class ItemCuciWidget extends StatefulWidget {
   const ItemCuciWidget({super.key});

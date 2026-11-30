@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class TopRankOwnerSkeleton extends StatefulWidget {
   const TopRankOwnerSkeleton({super.key});

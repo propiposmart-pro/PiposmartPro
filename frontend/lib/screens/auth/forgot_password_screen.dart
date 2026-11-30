@@ -1,12 +1,12 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'dart:async';
 
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
-import 'package:ayocucinew/shared/widgets/custom_textfield.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/custom_textfield.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';

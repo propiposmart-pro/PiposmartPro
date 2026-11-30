@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/utils/quantity_formatter.dart';
+import 'package:piposmart_pro/core/utils/quantity_formatter.dart';
 import 'package:pdf/pdf.dart';
 import 'package:provider/provider.dart';
 import '../../../core/utils/report_export_builder.dart';

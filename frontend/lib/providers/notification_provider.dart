@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
-import 'package:ayocucinew/core/events/app_events.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/events/app_events.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
 import 'package:flutter/material.dart';
 import '../../data/models/notif_model.dart';
 

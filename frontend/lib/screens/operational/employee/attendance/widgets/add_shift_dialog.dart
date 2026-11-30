@@ -1,4 +1,4 @@
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_configuration.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_configuration.dart';
 import 'package:flutter/material.dart';
 
 class AddShiftDialog extends StatefulWidget {

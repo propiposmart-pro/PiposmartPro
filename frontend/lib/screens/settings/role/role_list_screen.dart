@@ -1,16 +1,16 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // ignore_for_file: use_build_context_synchronously
 
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/settings/role/widgets/role_form_screen.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/settings/role/widgets/role_form_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../../../providers/role_provider.dart';
 import '../../../data/models/role_model.dart';
 import '../../../shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class RoleListScreen extends StatefulWidget {
   const RoleListScreen({super.key});

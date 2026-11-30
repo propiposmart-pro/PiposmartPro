@@ -1,8 +1,8 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/utils/unit_label.dart';
+import 'package:piposmart_pro/core/utils/unit_label.dart';
 import 'package:intl/intl.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class TransactionSummarySection extends StatefulWidget {
   final List cartItems;

@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:ayocucinew/core/update/app_version.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/update/app_version.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
 import 'package:flutter/foundation.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';

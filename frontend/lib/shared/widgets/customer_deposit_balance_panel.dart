@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/utils/quantity_formatter.dart';
+import 'package:piposmart_pro/core/utils/quantity_formatter.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/theme/app_font.dart';

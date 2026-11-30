@@ -1,14 +1,14 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // lib/screens/auth/login_screen.dart
 
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'dart:io';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/register_provider.dart';
-import 'package:ayocucinew/screens/auth/forgot_password_screen.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/register_provider.dart';
+import 'package:piposmart_pro/screens/auth/forgot_password_screen.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:provider/provider.dart';
 import '../../providers/auth_provider.dart';
@@ -16,7 +16,7 @@ import '../../shared/widgets/custom_textfield.dart';
 import '../../shared/widgets/custom_toast.dart';
 import '../../shared/widgets/app_version_text.dart';
 import '../../shared/widgets/app_asset_image.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 /// Aktif hanya di build internal: `flutter build ... --dart-define=IMPERSONATION=true`.
 /// Default false → tombol impersonation TIDAK ADA di build store.

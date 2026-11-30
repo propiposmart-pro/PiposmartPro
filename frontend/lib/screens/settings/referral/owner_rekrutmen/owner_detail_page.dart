@@ -1,12 +1,12 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/data/models/referral_model.dart';
-import 'package:ayocucinew/providers/referral_provider.dart';
-import 'package:ayocucinew/screens/settings/referral/widgets/referral_empty_state.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/data/models/referral_model.dart';
+import 'package:piposmart_pro/providers/referral_provider.dart';
+import 'package:piposmart_pro/screens/settings/referral/widgets/referral_empty_state.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class OwnerDetailPage extends StatefulWidget {
   final ReferralRecruitedOwnerModel owner;

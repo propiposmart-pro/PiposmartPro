@@ -1,4 +1,4 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../../core/utils/api_client.dart';
@@ -7,7 +7,7 @@ import '../../../providers/content_provider.dart';
 import '../../../shared/widgets/app_cached_network_image.dart';
 import '../content_list_screen.dart';
 import '../content_detail_screen.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class InfoSlider extends StatefulWidget {
   final bool isDarkBackground;

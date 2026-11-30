@@ -1,20 +1,20 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // lib/screens/operational/customer/manage_customer_screen.dart
 // ignore_for_file: use_build_context_synchronously
 
-import 'package:ayocucinew/data/models/customer_model.dart';
-import 'package:ayocucinew/core/utils/contact_phone_formatter.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/shared/widgets/custom_textfield.dart';
+import 'package:piposmart_pro/data/models/customer_model.dart';
+import 'package:piposmart_pro/core/utils/contact_phone_formatter.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/shared/widgets/custom_textfield.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:flutter_contacts/flutter_contacts.dart'; // v2.x.x
 import '../../../../providers/customer_provider.dart';
 import '../../../../providers/auth_provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class _CustomerNameInputFormatter extends TextInputFormatter {
   @override

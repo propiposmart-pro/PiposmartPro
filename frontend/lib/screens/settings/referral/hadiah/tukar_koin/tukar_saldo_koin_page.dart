@@ -1,8 +1,8 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/data/models/referral_model.dart';
-import 'package:ayocucinew/providers/koin_provider.dart';
-import 'package:ayocucinew/screens/settings/referral/widgets/referral_empty_state.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/data/models/referral_model.dart';
+import 'package:piposmart_pro/providers/koin_provider.dart';
+import 'package:piposmart_pro/screens/settings/referral/widgets/referral_empty_state.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
@@ -13,7 +13,7 @@ import 'widgets/outlet_selector_dropdown.dart';
 import 'widgets/total_koin_display.dart';
 import 'widgets/ketentuan_penukaran.dart';
 import 'widgets/konfirmasi_penukaran_sheet.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class OutletOption {
   final String id;

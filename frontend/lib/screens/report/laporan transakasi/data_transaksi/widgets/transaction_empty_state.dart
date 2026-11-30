@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/empty_state_widget.dart';
+import 'package:piposmart_pro/shared/widgets/empty_state_widget.dart';
 
 class TransactionEmptyState extends StatelessWidget {
   const TransactionEmptyState({super.key});

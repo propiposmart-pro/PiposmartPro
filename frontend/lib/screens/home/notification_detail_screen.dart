@@ -1,12 +1,12 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:ayocucinew/shared/widgets/app_asset_image.dart';
+import 'package:piposmart_pro/shared/widgets/app_asset_image.dart';
 import '../../data/models/notif_model.dart';
 import '../../core/utils/api_client.dart';
 import '../../shared/widgets/app_cached_network_image.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 import '../../core/service/notification_navigation_service.dart';
 
 class NotificationDetailScreen extends StatelessWidget {

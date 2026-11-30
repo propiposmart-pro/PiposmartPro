@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:provider/provider.dart';
 import '../../../providers/status_provider.dart';
 import '../../../shared/widgets/empty_state_widget.dart';

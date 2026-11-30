@@ -1,14 +1,14 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
-import 'package:ayocucinew/shared/widgets/app_search_field.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_search_field.dart';
 import 'package:provider/provider.dart';
 import '../../../../data/models/item_model.dart';
 import '../../../../shared/widgets/custom_toast.dart';
 import '../../../../providers/transaction_provider.dart';
 import '../../../../providers/item_provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 
 class ItemSelectionPage extends StatefulWidget {
   final String? serviceName;

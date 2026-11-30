@@ -1,6 +1,6 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_schedule_editor_sheet.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_schedule_editor_sheet.dart';
 import 'package:flutter/material.dart';
 
 class InventoryStockReminderCard extends StatelessWidget {

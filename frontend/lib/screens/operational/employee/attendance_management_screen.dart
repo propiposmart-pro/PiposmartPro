@@ -1,22 +1,22 @@
 import 'dart:async';
 
-import 'package:ayocucinew/core/events/app_events.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/attendance_management_shimmer.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_configuration.dart';
-import 'package:ayocucinew/providers/attendance_provider.dart';
+import 'package:piposmart_pro/core/events/app_events.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/attendance_management_shimmer.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_configuration.dart';
+import 'package:piposmart_pro/providers/attendance_provider.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_settings_screen.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_holiday_screen.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/attendance_app_bar.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/attendance_empty_state.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/configured_attendance_view.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/assign_employees_dialog.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/providers/pegawai_provider.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_settings_screen.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_holiday_screen.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/attendance_app_bar.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/attendance_empty_state.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/configured_attendance_view.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/assign_employees_dialog.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/providers/pegawai_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:ayocucinew/screens/home/widgets/tutorial/first_home_tutorial_overlay.dart';
+import 'package:piposmart_pro/screens/home/widgets/tutorial/first_home_tutorial_overlay.dart';
 
 class AttendanceManagementScreen extends StatefulWidget {
   const AttendanceManagementScreen({super.key});

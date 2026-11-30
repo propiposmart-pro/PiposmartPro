@@ -1,10 +1,10 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/data/models/printer_device_model.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/data/models/printer_device_model.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/providers/permission_provider.dart';
+import 'package:piposmart_pro/providers/permission_provider.dart';
 
 class PermissionPage extends StatelessWidget {
   const PermissionPage({super.key});

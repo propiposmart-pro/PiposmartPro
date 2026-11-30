@@ -1,4 +1,4 @@
-import 'package:ayocucinew/data/models/pegawai_model.dart';
+import 'package:piposmart_pro/data/models/pegawai_model.dart';
 import 'package:flutter/material.dart';
 
 /// Dialog centang karyawan untuk sebuah shift.

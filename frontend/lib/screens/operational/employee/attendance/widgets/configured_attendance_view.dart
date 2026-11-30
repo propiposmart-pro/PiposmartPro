@@ -1,7 +1,7 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/providers/attendance_provider.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/attendance_configuration.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/attendance_provider.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/attendance_configuration.dart';
 import 'package:flutter/material.dart';
 
 part 'configured_attendance/schedule_hero.dart';

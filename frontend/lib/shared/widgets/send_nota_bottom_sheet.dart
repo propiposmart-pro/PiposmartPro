@@ -1,11 +1,11 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:android_intent_plus/android_intent.dart';
 import 'package:android_intent_plus/flag.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/data/models/customer_model.dart';
-import 'package:ayocucinew/data/models/setting_nota_model.dart';
-import 'package:ayocucinew/shared/widgets/nota_text_builder.dart';
-import 'package:ayocucinew/shared/widgets/send_nota_image.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/data/models/customer_model.dart';
+import 'package:piposmart_pro/data/models/setting_nota_model.dart';
+import 'package:piposmart_pro/shared/widgets/nota_text_builder.dart';
+import 'package:piposmart_pro/shared/widgets/send_nota_image.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';

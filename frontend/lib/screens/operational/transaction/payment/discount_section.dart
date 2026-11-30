@@ -1,11 +1,11 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/operational/transaction/payment/widgets/modal_diskon.dart';
-import 'package:ayocucinew/providers/transaction_provider.dart';
-import 'package:ayocucinew/providers/diskon_provider.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/operational/transaction/payment/widgets/modal_diskon.dart';
+import 'package:piposmart_pro/providers/transaction_provider.dart';
+import 'package:piposmart_pro/providers/diskon_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class DiscountSection extends StatelessWidget {
   const DiscountSection({super.key});

@@ -1,9 +1,9 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:ayocucinew/shared/widgets/currency_formatter.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/currency_formatter.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class NominalInputSection extends StatefulWidget {
   final TextEditingController controller;

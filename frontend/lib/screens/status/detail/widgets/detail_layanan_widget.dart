@@ -1,9 +1,9 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/utils/unit_label.dart';
-import 'package:ayocucinew/data/models/transaction_model.dart';
-import 'package:ayocucinew/shared/widgets/currency_formatter.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/utils/unit_label.dart';
+import 'package:piposmart_pro/data/models/transaction_model.dart';
+import 'package:piposmart_pro/shared/widgets/currency_formatter.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class DetailLayananTile extends StatelessWidget {
   final CartItem item;

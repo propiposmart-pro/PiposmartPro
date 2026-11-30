@@ -1,6 +1,6 @@
 import 'dart:math' show cos, sin, pi;
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class OrangeSpinner extends StatefulWidget {
   final double size;

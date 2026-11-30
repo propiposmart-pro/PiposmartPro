@@ -1,12 +1,12 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/providers/attendance_provider.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/attendance_app_bar.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/section_title.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/settings_section.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/shared/widgets/skeleton_loader.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/providers/attendance_provider.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/attendance_app_bar.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/section_title.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/settings_section.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/shared/widgets/skeleton_loader.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

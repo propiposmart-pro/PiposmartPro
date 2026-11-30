@@ -3,7 +3,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -11,18 +11,18 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:provider/provider.dart';
 
 import 'firebase_options.dart';
-import 'package:ayocucinew/core/service/fcm_service.dart';
-import 'package:ayocucinew/core/service/notification_navigation_service.dart';
-import 'package:ayocucinew/core/utils/app_image_cache.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/app_providers.dart';
-import 'package:ayocucinew/app_router.dart';
-import 'package:ayocucinew/app_links_handler.dart';
-import 'package:ayocucinew/core/theme/app_theme.dart';
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/core/events/app_events.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/core/service/fcm_service.dart';
+import 'package:piposmart_pro/core/service/notification_navigation_service.dart';
+import 'package:piposmart_pro/core/utils/app_image_cache.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/app_providers.dart';
+import 'package:piposmart_pro/app_router.dart';
+import 'package:piposmart_pro/app_links_handler.dart';
+import 'package:piposmart_pro/core/theme/app_theme.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/core/events/app_events.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -1,6 +1,6 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/screens/operational/employee/attendance/widgets/time_input.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/screens/operational/employee/attendance/widgets/time_input.dart';
 import 'package:flutter/material.dart';
 
 class DigitalTimeDialog extends StatefulWidget {

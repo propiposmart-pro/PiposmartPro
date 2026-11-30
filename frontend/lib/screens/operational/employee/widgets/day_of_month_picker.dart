@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 /// Dialog pemilih tanggal murni (1-31) untuk jadwal gaji bulanan berulang.
 /// Tidak menampilkan konteks bulan/tahun seperti [showDatePicker] — hanya grid

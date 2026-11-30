@@ -1,6 +1,6 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/screens/inventory/models/inventory_category.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/screens/inventory/models/inventory_category.dart';
 import 'package:flutter/material.dart';
 
 class InventoryCategoryEditorSheet extends StatefulWidget {

@@ -1,7 +1,7 @@
 // ignore_for_file: use_build_context_synchronously
 
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/data/models/printer_device_model.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/data/models/printer_device_model.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -10,7 +10,7 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:http/http.dart' as http;
 import 'package:image/image.dart' as img;
-import 'package:ayocucinew/core/utils/logo_thermal.dart';
+import 'package:piposmart_pro/core/utils/logo_thermal.dart';
 import 'dart:convert';
 import 'dart:async';
 

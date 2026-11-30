@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:ayocucinew/shared/widgets/ceremonial_success_screen.dart';
+import 'package:piposmart_pro/shared/widgets/ceremonial_success_screen.dart';
 
 enum AddonSuccessKind { firstActivation, renewed, updated }
 

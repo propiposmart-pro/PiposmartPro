@@ -1,4 +1,4 @@
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:flutter/material.dart';
 
 class AttendanceManagementShimmer extends StatelessWidget {

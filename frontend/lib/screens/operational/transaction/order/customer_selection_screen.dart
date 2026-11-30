@@ -1,7 +1,7 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
-import 'package:ayocucinew/shared/widgets/app_search_field.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_search_field.dart';
 import 'package:provider/provider.dart';
 import '../../../../providers/customer_provider.dart';
 import '../../../../providers/transaction_provider.dart';
@@ -9,9 +9,9 @@ import '../../../../shared/widgets/empty_state_widget.dart';
 import '../../../report/widgets/report_error_view.dart';
 import '../../../../data/models/customer_model.dart';
 import '../../customer/manage_customer_screen.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/shared/widgets/customer_deposit_balance_panel.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/customer_deposit_balance_panel.dart';
 
 class CustomerSelectionScreen extends StatefulWidget {
   const CustomerSelectionScreen({super.key});

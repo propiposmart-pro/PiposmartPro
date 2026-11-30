@@ -1,5 +1,5 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
@@ -7,8 +7,8 @@ import 'package:intl/intl.dart';
 import '../../../providers/koin_provider.dart';
 import '../../../data/models/koin_model.dart';
 import 'detail_history_koin.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 
 class HistoryKoinScreen extends StatefulWidget {
   const HistoryKoinScreen({super.key});

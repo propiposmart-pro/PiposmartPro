@@ -7,10 +7,10 @@ import 'dart:async';
 import 'package:app_links/app_links.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/providers/addon_provider.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/koin_provider.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/providers/addon_provider.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/koin_provider.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 
 class AppLinksHandler {
   final GlobalKey<NavigatorState> navigatorKey;

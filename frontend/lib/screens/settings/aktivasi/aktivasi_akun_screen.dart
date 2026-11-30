@@ -1,25 +1,25 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // ignore_for_file: use_build_context_synchronously
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/addon_provider.dart';
-import 'package:ayocucinew/providers/koin_provider.dart';
-import 'package:ayocucinew/providers/pegawai_provider.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/checkout_aktivasi_screen.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/free_aktivasi_screen.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/pembelian_saya_screen.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/ringkasan_pesanan_screen.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/widgets/aktivasi_banner_widget.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/widgets/bottom_cta_widget.dart';
-import 'package:ayocucinew/screens/settings/aktivasi/widgets/outlet_pro_success_screen.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/addon_provider.dart';
+import 'package:piposmart_pro/providers/koin_provider.dart';
+import 'package:piposmart_pro/providers/pegawai_provider.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/checkout_aktivasi_screen.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/free_aktivasi_screen.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/pembelian_saya_screen.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/ringkasan_pesanan_screen.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/widgets/aktivasi_banner_widget.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/widgets/bottom_cta_widget.dart';
+import 'package:piposmart_pro/screens/settings/aktivasi/widgets/outlet_pro_success_screen.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
 import 'dart:async';
-import 'package:ayocucinew/core/events/app_events.dart';
-import 'package:ayocucinew/data/models/addon_model.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/events/app_events.dart';
+import 'package:piposmart_pro/data/models/addon_model.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 import 'dart:math' as math;
 
 class AktivasiAkunScreen extends StatefulWidget {

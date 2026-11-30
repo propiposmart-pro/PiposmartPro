@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class ReferralPageSkeleton extends StatefulWidget {
   const ReferralPageSkeleton({super.key});

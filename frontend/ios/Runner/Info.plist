@@ -7,7 +7,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>$(DEVELOPMENT_LANGUAGE)</string>
     <key>CFBundleDisplayName</key>
-    <string>Ayo Cuci</string>
+    <string>Piposmart Pro</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -15,7 +15,7 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Ayo Cuci</string>
+    <string>Piposmart Pro</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -57,19 +57,19 @@
         <string>whatsapp-business</string>
     </array>
     <key>NSContactsUsageDescription</key>
-    <string>AyoCuci mengakses kontak agar Anda bisa memilih kontak untuk didaftarkan sebagai pelanggan. Hanya kontak yang Anda pilih (nama dan nomor telepon) yang akan diunggah ke server AyoCuci dan disimpan sebagai data pelanggan laundry Anda.</string>
+    <string>Piposmart Pro mengakses kontak agar Anda bisa memilih kontak untuk didaftarkan sebagai pelanggan. Hanya kontak yang Anda pilih (nama dan nomor telepon) yang akan diunggah ke server Piposmart Pro dan disimpan sebagai data pelanggan laundry Anda.</string>
     <key>NSCameraUsageDescription</key>
-    <string>AyoCuci memerlukan akses kamera untuk scan QR struk dan mengambil foto saat upload gambar.</string>
+    <string>Piposmart Pro memerlukan akses kamera untuk scan QR struk dan mengambil foto saat upload gambar.</string>
     <key>NSLocationWhenInUseUsageDescription</key>
-    <string>AyoCuci menggunakan lokasi untuk menentukan titik outlet dan memvalidasi absensi karyawan.</string>
+    <string>Piposmart Pro menggunakan lokasi untuk menentukan titik outlet dan memvalidasi absensi karyawan.</string>
     <key>NSPhotoLibraryUsageDescription</key>
-    <string>AyoCuci memerlukan akses galeri untuk memilih logo nota dan gambar lain yang ingin diunggah.</string>
+    <string>Piposmart Pro memerlukan akses galeri untuk memilih logo nota dan gambar lain yang ingin diunggah.</string>
     <key>NSPhotoLibraryAddUsageDescription</key>
-    <string>AyoCuci memerlukan akses foto untuk menyimpan atau memproses gambar yang dipilih pengguna.</string>
+    <string>Piposmart Pro memerlukan akses foto untuk menyimpan atau memproses gambar yang dipilih pengguna.</string>
     <key>NSBluetoothAlwaysUsageDescription</key>
-    <string>AyoCuci memerlukan akses Bluetooth untuk mencari dan menghubungkan printer thermal yang kompatibel.</string>
+    <string>Piposmart Pro memerlukan akses Bluetooth untuk mencari dan menghubungkan printer thermal yang kompatibel.</string>
     <key>NSBluetoothPeripheralUsageDescription</key>
-    <string>AyoCuci memerlukan akses Bluetooth untuk mencetak nota ke printer thermal yang kompatibel.</string>
+    <string>Piposmart Pro memerlukan akses Bluetooth untuk mencetak nota ke printer thermal yang kompatibel.</string>
     <key>UIBackgroundModes</key>
     <array>
         <string>remote-notification</string>

@@ -1,13 +1,13 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/auth/legal/kebijakan_privasi.dart';
-import 'package:ayocucinew/screens/auth/legal/syarat_dan_ketentuan.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/auth/legal/kebijakan_privasi.dart';
+import 'package:piposmart_pro/screens/auth/legal/syarat_dan_ketentuan.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:provider/provider.dart';
 import '../../../providers/setting_provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class TentangKamiPage extends StatelessWidget {
   const TentangKamiPage({super.key});

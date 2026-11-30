@@ -1,11 +1,11 @@
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/providers/summary_provider.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/providers/summary_provider.dart';
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/screens/ringkasan/summary_detail_screen.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/shared/widgets/responsive_center.dart';
+import 'package:piposmart_pro/screens/ringkasan/summary_detail_screen.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/shared/widgets/responsive_center.dart';
 
 class SummaryScreen extends StatefulWidget {
   const SummaryScreen({super.key});

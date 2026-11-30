@@ -1,21 +1,21 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/data/models/referral_model.dart';
-import 'package:ayocucinew/providers/auth_provider.dart';
-import 'package:ayocucinew/providers/koin_provider.dart';
-import 'package:ayocucinew/providers/referral_provider.dart';
-import 'package:ayocucinew/providers/setting_provider.dart';
-import 'package:ayocucinew/screens/settings/referral/hadiah/cairkan_saldo/cairkan_saldo_page.dart';
-import 'package:ayocucinew/screens/settings/referral/hadiah/reward_history_screen.dart';
-import 'package:ayocucinew/screens/settings/referral/hadiah/tukar_koin/tukar_saldo_koin_page.dart';
-import 'package:ayocucinew/screens/settings/referral/widgets/referral_empty_state.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
-import 'package:ayocucinew/shared/widgets/my_reward_skeleton.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/data/models/referral_model.dart';
+import 'package:piposmart_pro/providers/auth_provider.dart';
+import 'package:piposmart_pro/providers/koin_provider.dart';
+import 'package:piposmart_pro/providers/referral_provider.dart';
+import 'package:piposmart_pro/providers/setting_provider.dart';
+import 'package:piposmart_pro/screens/settings/referral/hadiah/cairkan_saldo/cairkan_saldo_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/hadiah/reward_history_screen.dart';
+import 'package:piposmart_pro/screens/settings/referral/hadiah/tukar_koin/tukar_saldo_koin_page.dart';
+import 'package:piposmart_pro/screens/settings/referral/widgets/referral_empty_state.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/shared/widgets/my_reward_skeleton.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'widgets/reward_balance_card.dart';
 import 'widgets/reward_summary_card.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class MyRewardPage extends StatefulWidget {
   const MyRewardPage({super.key});

@@ -1,25 +1,25 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
 import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
-import 'package:ayocucinew/core/utils/logo_thermal.dart';
+import 'package:piposmart_pro/core/utils/logo_thermal.dart';
 
-import 'package:ayocucinew/core/utils/api_client.dart';
-import 'package:ayocucinew/data/models/setting_nota_model.dart';
-import 'package:ayocucinew/providers/app_provider.dart';
-import 'package:ayocucinew/providers/setting_nota_provider.dart';
-import 'package:ayocucinew/screens/settings/printer/widgets/review_nota.dart';
-import 'package:ayocucinew/shared/widgets/app_cached_network_image.dart';
-import 'package:ayocucinew/shared/widgets/app_shimmer.dart';
-import 'package:ayocucinew/shared/widgets/custom_toast.dart';
+import 'package:piposmart_pro/core/utils/api_client.dart';
+import 'package:piposmart_pro/data/models/setting_nota_model.dart';
+import 'package:piposmart_pro/providers/app_provider.dart';
+import 'package:piposmart_pro/providers/setting_nota_provider.dart';
+import 'package:piposmart_pro/screens/settings/printer/widgets/review_nota.dart';
+import 'package:piposmart_pro/shared/widgets/app_cached_network_image.dart';
+import 'package:piposmart_pro/shared/widgets/app_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/custom_toast.dart';
 import 'package:crop_your_image/crop_your_image.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
 
 class NotaSettingsPage extends StatefulWidget {
   const NotaSettingsPage({super.key});

@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:ayocucinew/shared/widgets/app_update_prompt_card.dart';
+import 'package:piposmart_pro/shared/widgets/app_update_prompt_card.dart';
 import 'package:flutter/material.dart';
 
 class UpdateRequiredView extends StatelessWidget {

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
-import 'package:ayocucinew/core/theme/app_palette.dart';
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/inventory/inventory_settings_screen.dart';
-import 'package:ayocucinew/providers/inventory_provider.dart';
-import 'package:ayocucinew/screens/inventory/widgets/inventory_loading_shimmer.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/core/theme/app_palette.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/inventory/inventory_settings_screen.dart';
+import 'package:piposmart_pro/providers/inventory_provider.dart';
+import 'package:piposmart_pro/screens/inventory/widgets/inventory_loading_shimmer.dart';
 import 'package:provider/provider.dart';
 
 class InventoryScreen extends StatefulWidget {

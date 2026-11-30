@@ -1,8 +1,8 @@
-import 'package:ayocucinew/shared/widgets/app_scaffold.dart';
+import 'package:piposmart_pro/shared/widgets/app_scaffold.dart';
 // lib/screens/operational/pengeluaran/pengeluaran_item_detail_screen.dart
 
-import 'package:ayocucinew/core/theme/app_font.dart';
-import 'package:ayocucinew/screens/operational/pengeluaran/pengeluaran_form_screen.dart';
+import 'package:piposmart_pro/core/theme/app_font.dart';
+import 'package:piposmart_pro/screens/operational/pengeluaran/pengeluaran_form_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import 'package:ayocucinew/data/models/customer_model.dart';
-import 'package:ayocucinew/data/models/setting_nota_model.dart';
-import 'package:ayocucinew/shared/widgets/nota_text_builder.dart';
+import 'package:piposmart_pro/data/models/customer_model.dart';
+import 'package:piposmart_pro/data/models/setting_nota_model.dart';
+import 'package:piposmart_pro/shared/widgets/nota_text_builder.dart';
 
 /// Preview struk WYSIWYG: merender teks yang PERSIS dikirim ke printer
 /// (`NotaTextBuilder`) dalam font monospace, dengan interpretasi marker yang
