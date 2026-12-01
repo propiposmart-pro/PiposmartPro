@@ -47,6 +47,7 @@ app.*.map.json
 # Dart-define environment variables (JANGAN commit ini — berisi secret)
 dart-define.json
 .env
+!.env.example
 
 # Apple signing/APNs keys and stray duplicate Firebase config — never commit
 *.p8
